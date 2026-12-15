@@ -3,9 +3,9 @@
 **Empresa:** ParguelaPlus S.L.  
 **Módulo:** Sistemas de Xestión Empresarial  
 **Curso:** CFGS DAM 2 · 2026–2027  
-**Alumno/a:** [Nombre y apellidos]  
+**Alumno/a:** Antón Seoane Rodríguez  
 **Fecha:** 10/12/2026  
-**Repositorio:** [URL del repositorio]  
+**Repositorio:** https://github.com/arseoane/sxe_tarea13  
 **Base de datos:** `real` (Odoo de explotación)  
 **Copia previa:** `real_antes_t13`
 
